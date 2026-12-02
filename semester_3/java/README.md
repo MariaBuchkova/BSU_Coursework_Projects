@@ -12,18 +12,27 @@ No featured works yet.
 
 ## Other works
 
-| **Project**                                                                                                    | **Description**                                                      |
+| **Project** | **Description** |
 |----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
-| [**row_mode_sub_lab1**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/row_mode_sub_lab1)   | Matrix processing and finding the most frequently occurring element. |
-| [**case_swap_lab2**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/case_swap_lab2)         | String processing and changing the case of characters.               |
-| [**text_app_lab3**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/text_app_lab3)           | Java class for working with text as a sequence of sentences.         |
-| [**class_scedule_lab4**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/class_scedule_lab4) | Array-based Java schedule with add, insert, replace, remove.         |
-
+| [**row_mode_sub_lab1**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/row_mode_sub_lab1) | Matrix processing and finding the most frequently occurring element. |
+| [**case_swap_lab2**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/case_swap_lab2) | String processing and changing the case of characters. |
+| [**text_app_lab3**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/text_app_lab3) | Java class for working with text as a sequence of sentences. |
+| [**class_scedule_lab4**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/class_scedule_lab4) | Array-based Java schedule with add, insert, replace, remove. |
+| [**client_server_lab7**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/client_server_lab7) | Multithreaded client-server application for theatre ticket reservations using TCP sockets and object serialization. |
 
 ## Future works
+
+- [**medical_workers_properties_lab5**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/medical_workers_properties_lab5) — An ambulance station management application featuring an object-oriented hierarchy of medical workers, including nurses, feldshers, and doctors with specialized roles. The project demonstrates Java serialization, file-based data storage, exception handling, and multilingual localization using `ResourceBundle`.
+
+- [**index_parking_lab6**](https://github.com/maria11-lab/bsu_repo/tree/main/semester_3/java/index_parking_lab6) — A parking record management application with binary file storage and multiple indexes for efficient searching and sorting. The project includes adding and deleting records, range-based searches, reverse sorting, data compression, and index maintenance.
 
 ## Technologies
 
 - Java
 - Object-Oriented Programming
 - Algorithms and Data Structures
+- Java Collections Framework
+- File I/O and Serialization
+- Multithreading
+- TCP Sockets
+- ResourceBundle and Localization
