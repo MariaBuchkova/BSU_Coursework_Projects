@@ -1,0 +1,63 @@
+<Window x:Class="Lab6.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:c="clr-namespace:Lab6.Controls"
+        Title="Лабораторная работа 6 - буква Б" Width="1200" Height="780"
+        WindowStartupLocation="CenterScreen">
+    <Window.Resources>
+        <Style TargetType="TextBox">
+            <Setter Property="Width" Value="55"/>
+            <Setter Property="Margin" Value="2"/>
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="2,4,2,10"/>
+            <Setter Property="Padding" Value="4"/>
+        </Style>
+    </Window.Resources>
+    <DockPanel>
+        <ScrollViewer DockPanel.Dock="Left" Width="300" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="10">
+                <TextBlock Text="Масштабирование (Sx, Sy, Sz)" FontWeight="Bold"/>
+                <StackPanel Orientation="Horizontal">
+                    <TextBox x:Name="Sx" Text="1.5"/><TextBox x:Name="Sy" Text="1.5"/><TextBox x:Name="Sz" Text="1.5"/>
+                </StackPanel>
+                <Button Content="Масштабировать" Click="Scale_Click"/>
+
+                <TextBlock Text="Перенос (dx, dy, dz)" FontWeight="Bold"/>
+                <StackPanel Orientation="Horizontal">
+                    <TextBox x:Name="Dx" Text="1"/><TextBox x:Name="Dy" Text="1"/><TextBox x:Name="Dz" Text="0"/>
+                </StackPanel>
+                <Button Content="Перенести" Click="Move_Click"/>
+
+                <TextBlock Text="Вращение вокруг оси P1-P2" FontWeight="Bold"/>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="P1 " VerticalAlignment="Center"/>
+                    <TextBox x:Name="X1" Text="0"/><TextBox x:Name="Y1" Text="0"/><TextBox x:Name="Z1" Text="0"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="P2 " VerticalAlignment="Center"/>
+                    <TextBox x:Name="X2" Text="1"/><TextBox x:Name="Y2" Text="1"/><TextBox x:Name="Z2" Text="1"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Угол, ° " VerticalAlignment="Center"/>
+                    <TextBox x:Name="Angle" Text="30"/>
+                </StackPanel>
+                <Button Content="Повернуть" Click="Rotate_Click"/>
+                <Button Content="Сброс" Click="Reset_Click"/>
+
+                <TextBlock Text="Матрица последней операции" FontWeight="Bold"/>
+                <TextBlock x:Name="LastMatrix" FontFamily="Consolas" Margin="0,4,0,10"/>
+                <TextBlock Text="Итоговая матрица преобразования" FontWeight="Bold"/>
+                <TextBlock x:Name="TotalMatrix" FontFamily="Consolas" Margin="0,4,0,10"/>
+                <TextBlock TextWrapping="Wrap" Foreground="Gray"
+                           Text="3D-вид: тяните мышью, чтобы осмотреть. Колесо - масштаб отображения. Пунктир - ось вращения."/>
+            </StackPanel>
+        </ScrollViewer>
+        <UniformGrid Rows="2" Columns="2">
+            <Border BorderBrush="Gray" BorderThickness="1"><c:SceneCanvas x:Name="View3D" Background="White" ClipToBounds="True"/></Border>
+            <Border BorderBrush="Gray" BorderThickness="1"><c:SceneCanvas x:Name="ViewXY" Background="White" ClipToBounds="True"/></Border>
+            <Border BorderBrush="Gray" BorderThickness="1"><c:SceneCanvas x:Name="ViewXZ" Background="White" ClipToBounds="True"/></Border>
+            <Border BorderBrush="Gray" BorderThickness="1"><c:SceneCanvas x:Name="ViewYZ" Background="White" ClipToBounds="True"/></Border>
+        </UniformGrid>
+    </DockPanel>
+</Window>
